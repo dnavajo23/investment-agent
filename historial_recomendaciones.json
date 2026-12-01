@@ -5286,12 +5286,12 @@
         "stop_loss": 8.58
       }
     ],
-    "verificado": false
+    "verificado": true
   },
   {
     "fecha": "2026-11-24",
     "recomendaciones": [],
-    "verificado": false
+    "verificado": true
   },
   {
     "fecha": "2026-11-24",
@@ -5304,7 +5304,7 @@
         "stop_loss": 166.95
       }
     ],
-    "verificado": false
+    "verificado": true
   },
   {
     "fecha": "2026-11-25",
@@ -5458,6 +5458,11 @@
         "stop_loss": 534.0
       }
     ],
+    "verificado": false
+  },
+  {
+    "fecha": "2026-12-01",
+    "recomendaciones": [],
     "verificado": false
   }
 ]
