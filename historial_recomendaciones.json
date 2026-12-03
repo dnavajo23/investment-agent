@@ -5518,5 +5518,32 @@
       }
     ],
     "verificado": false
+  },
+  {
+    "fecha": "2026-12-03",
+    "recomendaciones": [
+      {
+        "ticker": "CRWD",
+        "accion": "COMPRAR",
+        "precio": 271.15,
+        "take_profit": 302.4,
+        "stop_loss": 251.1
+      },
+      {
+        "ticker": "NET",
+        "accion": "COMPRAR",
+        "precio": 380.74,
+        "take_profit": 423.36,
+        "stop_loss": 351.54
+      },
+      {
+        "ticker": "CSCO",
+        "accion": "COMPRAR",
+        "precio": 109.45,
+        "take_profit": 121.52,
+        "stop_loss": 100.91
+      }
+    ],
+    "verificado": false
   }
 ]
