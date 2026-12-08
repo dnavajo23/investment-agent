@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07",
+  "actualizado": "2026-12-08",
   "posiciones": [
     {
       "ticker": "ZS",
@@ -7,8 +7,8 @@
       "precio": 130.73,
       "take_profit": 144.48,
       "stop_loss": 120.27,
-      "precio_actual": 272.97,
-      "cambio_1d": -8.07
+      "precio_actual": 273.85,
+      "cambio_1d": -7.78
     },
     {
       "ticker": "QCOM",
@@ -16,8 +16,8 @@
       "precio": 243.215,
       "take_profit": 270.0,
       "stop_loss": 224.0,
-      "precio_actual": 156.29,
-      "cambio_1d": -3.51
+      "precio_actual": 155.93,
+      "cambio_1d": -3.73
     },
     {
       "ticker": "LLY",
@@ -25,8 +25,8 @@
       "precio": 1131.87,
       "take_profit": 1.0,
       "stop_loss": 1.0,
-      "precio_actual": 1421.29,
-      "cambio_1d": -0.2
+      "precio_actual": 1428.54,
+      "cambio_1d": 0.31
     },
     {
       "ticker": "NET",
@@ -34,8 +34,8 @@
       "precio": 226.87,
       "take_profit": 250.88,
       "stop_loss": 208.32,
-      "precio_actual": 362.9,
-      "cambio_1d": -5.5
+      "precio_actual": 362.3,
+      "cambio_1d": -5.65
     },
     {
       "ticker": "GE",
@@ -43,8 +43,8 @@
       "precio": 320.82,
       "take_profit": 73.8,
       "stop_loss": 57.89,
-      "precio_actual": 331.49,
-      "cambio_1d": -1.58
+      "precio_actual": 332.61,
+      "cambio_1d": -1.25
     },
     {
       "ticker": "ORCL",
@@ -52,8 +52,8 @@
       "precio": 223.95,
       "take_profit": 250.82,
       "stop_loss": 208.27,
-      "precio_actual": 93.74,
-      "cambio_1d": -3.88
+      "precio_actual": 94.8,
+      "cambio_1d": -2.79
     },
     {
       "ticker": "CRM",
@@ -61,8 +61,8 @@
       "precio": 193.86,
       "take_profit": 217.12,
       "stop_loss": 180.29,
-      "precio_actual": 180.11,
-      "cambio_1d": -0.07
+      "precio_actual": 180.21,
+      "cambio_1d": -0.01
     },
     {
       "ticker": "ADBE",
@@ -70,8 +70,8 @@
       "precio": 256.94,
       "take_profit": 304.8,
       "stop_loss": 236.22,
-      "precio_actual": 216.08,
-      "cambio_1d": -1.15
+      "precio_actual": 214.91,
+      "cambio_1d": -1.69
     },
     {
       "ticker": "GS",
@@ -79,8 +79,8 @@
       "precio": 1049.01,
       "take_profit": 38.9,
       "stop_loss": 32.3,
-      "precio_actual": 803.21,
-      "cambio_1d": -1.99
+      "precio_actual": 801.5,
+      "cambio_1d": -2.2
     },
     {
       "ticker": "DE",
@@ -88,8 +88,8 @@
       "precio": 579.25,
       "take_profit": 625.59,
       "stop_loss": 539.0,
-      "precio_actual": 663.92,
-      "cambio_1d": -0.93
+      "precio_actual": 661.22,
+      "cambio_1d": -1.33
     },
     {
       "ticker": "CDNS",
@@ -97,8 +97,8 @@
       "precio": 393.26,
       "take_profit": 436.8,
       "stop_loss": 362.7,
-      "precio_actual": 289.92,
-      "cambio_1d": -0.92
+      "precio_actual": 290.14,
+      "cambio_1d": -0.85
     },
     {
       "ticker": "NOW",
@@ -106,8 +106,8 @@
       "precio": 114.095,
       "take_profit": 126.56,
       "stop_loss": 104.59,
-      "precio_actual": 83.52,
-      "cambio_1d": -1.11
+      "precio_actual": 83.49,
+      "cambio_1d": -1.15
     },
     {
       "ticker": "AMAT",
@@ -115,8 +115,8 @@
       "precio": 489.255,
       "take_profit": 528.12,
       "stop_loss": 454.77,
-      "precio_actual": 312.36,
-      "cambio_1d": -2.87
+      "precio_actual": 312.06,
+      "cambio_1d": -2.97
     },
     {
       "ticker": "LRCX",
@@ -124,8 +124,8 @@
       "precio": 324.45,
       "take_profit": 347.76,
       "stop_loss": 299.46,
-      "precio_actual": 191.1,
-      "cambio_1d": -2.75
+      "precio_actual": 190.42,
+      "cambio_1d": -3.09
     },
     {
       "ticker": "KO",
@@ -133,8 +133,8 @@
       "precio": 83.7,
       "take_profit": 93.52,
       "stop_loss": 78.49,
-      "precio_actual": 96.32,
-      "cambio_1d": 0.63
+      "precio_actual": 96.34,
+      "cambio_1d": 0.65
     },
     {
       "ticker": "AON",
@@ -142,8 +142,8 @@
       "precio": 339.03,
       "take_profit": 378.56,
       "stop_loss": 314.84,
-      "precio_actual": 336.67,
-      "cambio_1d": 0.99
+      "precio_actual": 337.24,
+      "cambio_1d": 1.16
     },
     {
       "ticker": "AMGN",
@@ -151,8 +151,8 @@
       "precio": 354.52,
       "take_profit": 397.06,
       "stop_loss": 329.7,
-      "precio_actual": 480.7,
-      "cambio_1d": -0.96
+      "precio_actual": 481.26,
+      "cambio_1d": -0.84
     },
     {
       "ticker": "NKE",
@@ -160,8 +160,8 @@
       "precio": 44.955,
       "take_profit": 49.84,
       "stop_loss": 41.39,
-      "precio_actual": 34.5,
-      "cambio_1d": -0.69
+      "precio_actual": 34.19,
+      "cambio_1d": -1.58
     },
     {
       "ticker": "CRWD",
@@ -169,8 +169,8 @@
       "precio": 691.1,
       "take_profit": 767.2,
       "stop_loss": 637.05,
-      "precio_actual": 245.01,
-      "cambio_1d": -8.34
+      "precio_actual": 245.47,
+      "cambio_1d": -8.17
     },
     {
       "ticker": "FDX",
@@ -178,8 +178,8 @@
       "precio": 338.0,
       "take_profit": 378.56,
       "stop_loss": 314.34,
-      "precio_actual": 309.96,
-      "cambio_1d": -4.42
+      "precio_actual": 309.15,
+      "cambio_1d": -4.67
     },
     {
       "ticker": "ADA-USD",
@@ -196,8 +196,8 @@
       "precio": 547.06,
       "take_profit": 612.71,
       "stop_loss": 509.77,
-      "precio_actual": 427.79,
-      "cambio_1d": -5.18
+      "precio_actual": 428.69,
+      "cambio_1d": -4.98
     },
     {
       "ticker": "SOXX",
@@ -205,8 +205,8 @@
       "precio": 628.005,
       "take_profit": 703.37,
       "stop_loss": 584.05,
-      "precio_actual": 131.93,
-      "cambio_1d": -4.12
+      "precio_actual": 131.86,
+      "cambio_1d": -4.17
     },
     {
       "ticker": "XRP-USD",
@@ -215,7 +215,7 @@
       "take_profit": 1.38,
       "stop_loss": 1.21,
       "precio_actual": 0.79,
-      "cambio_1d": 2.6
+      "cambio_1d": 0.0
     },
     {
       "ticker": "MCHP",
@@ -223,8 +223,8 @@
       "precio": 100.44,
       "take_profit": 112.49,
       "stop_loss": 93.41,
-      "precio_actual": 61.03,
-      "cambio_1d": -2.35
+      "precio_actual": 60.56,
+      "cambio_1d": -3.1
     },
     {
       "ticker": "HON",
@@ -232,8 +232,8 @@
       "precio": 230.04,
       "take_profit": 257.64,
       "stop_loss": 213.94,
-      "precio_actual": 229.83,
-      "cambio_1d": -1.25
+      "precio_actual": 230.25,
+      "cambio_1d": -1.07
     },
     {
       "ticker": "KLAC",
@@ -241,8 +241,8 @@
       "precio": 256.42,
       "take_profit": 274.32,
       "stop_loss": 236.22,
-      "precio_actual": 140.52,
-      "cambio_1d": -3.52
+      "precio_actual": 140.18,
+      "cambio_1d": -3.76
     },
     {
       "ticker": "QQQ",
@@ -250,8 +250,8 @@
       "precio": 744.0,
       "take_profit": 828.8,
       "stop_loss": 688.2,
-      "precio_actual": 643.43,
-      "cambio_1d": -1.68
+      "precio_actual": 644.16,
+      "cambio_1d": -1.57
     },
     {
       "ticker": "GDX",
@@ -259,8 +259,8 @@
       "precio": 87.48,
       "take_profit": 97.44,
       "stop_loss": 81.81,
-      "precio_actual": 81.82,
-      "cambio_1d": -1.26
+      "precio_actual": 82.2,
+      "cambio_1d": -0.8
     },
     {
       "ticker": "RTX",
@@ -268,8 +268,8 @@
       "precio": 192.58,
       "take_profit": 215.69,
       "stop_loss": 179.1,
-      "precio_actual": 202.89,
-      "cambio_1d": -1.63
+      "precio_actual": 203.16,
+      "cambio_1d": -1.5
     },
     {
       "ticker": "MS",
@@ -277,8 +277,8 @@
       "precio": 224.96,
       "take_profit": 251.95,
       "stop_loss": 209.21,
-      "precio_actual": 167.01,
-      "cambio_1d": -1.7
+      "precio_actual": 167.29,
+      "cambio_1d": -1.54
     },
     {
       "ticker": "TXN",
@@ -286,8 +286,8 @@
       "precio": 322.86,
       "take_profit": 361.6,
       "stop_loss": 301.87,
-      "precio_actual": 274.26,
-      "cambio_1d": -2.81
+      "precio_actual": 274.31,
+      "cambio_1d": -2.79
     },
     {
       "ticker": "CAT",
@@ -295,8 +295,8 @@
       "precio": 985.82,
       "take_profit": 1.0,
       "stop_loss": 921.19,
-      "precio_actual": 562.42,
-      "cambio_1d": -4.1
+      "precio_actual": 563.69,
+      "cambio_1d": -3.88
     },
     {
       "ticker": "ABBV",
@@ -304,8 +304,8 @@
       "precio": 231.435,
       "take_profit": 259.21,
       "stop_loss": 215.24,
-      "precio_actual": 289.01,
-      "cambio_1d": -0.19
+      "precio_actual": 289.37,
+      "cambio_1d": -0.06
     },
     {
       "ticker": "HD",
@@ -313,8 +313,8 @@
       "precio": 341.5001,
       "take_profit": 382.48,
       "stop_loss": 317.6,
-      "precio_actual": 352.5,
-      "cambio_1d": -1.2
+      "precio_actual": 352.2,
+      "cambio_1d": -1.29
     },
     {
       "ticker": "MRK",
@@ -322,8 +322,8 @@
       "precio": 123.665,
       "take_profit": 137.2,
       "stop_loss": 113.93,
-      "precio_actual": 143.1,
-      "cambio_1d": -1.01
+      "precio_actual": 143.05,
+      "cambio_1d": -1.04
     },
     {
       "ticker": "JNJ",
@@ -331,8 +331,8 @@
       "precio": 244.88,
       "take_profit": 273.28,
       "stop_loss": 231.8,
-      "precio_actual": 267.54,
-      "cambio_1d": -0.28
+      "precio_actual": 267.91,
+      "cambio_1d": -0.14
     },
     {
       "ticker": "SNOW",
@@ -340,8 +340,8 @@
       "precio": 248.96,
       "take_profit": 276.64,
       "stop_loss": 229.71,
-      "precio_actual": 284.24,
-      "cambio_1d": -3.05
+      "precio_actual": 282.53,
+      "cambio_1d": -3.64
     },
     {
       "ticker": "DDOG",
@@ -349,8 +349,8 @@
       "precio": 239.77,
       "take_profit": 266.56,
       "stop_loss": 221.34,
-      "precio_actual": 174.93,
-      "cambio_1d": -6.22
+      "precio_actual": 174.64,
+      "cambio_1d": -6.38
     },
     {
       "ticker": "SYK",
@@ -358,8 +358,8 @@
       "precio": 332.71,
       "take_profit": 370.72,
       "stop_loss": 307.83,
-      "precio_actual": 314.31,
-      "cambio_1d": -0.63
+      "precio_actual": 313.87,
+      "cambio_1d": -0.77
     },
     {
       "ticker": "MA",
@@ -367,7 +367,7 @@
       "precio": 509.64,
       "take_profit": 233.28,
       "stop_loss": 193.71,
-      "precio_actual": 674.52,
+      "precio_actual": 674.55,
       "cambio_1d": 0.97
     },
     {
@@ -376,8 +376,8 @@
       "precio": 11.9299,
       "take_profit": 12.74,
       "stop_loss": 11.09,
-      "precio_actual": 9.84,
-      "cambio_1d": -1.6
+      "precio_actual": 9.81,
+      "cambio_1d": -1.9
     },
     {
       "ticker": "ETN",
@@ -385,8 +385,8 @@
       "precio": 426.12,
       "take_profit": 475.0,
       "stop_loss": 394.9,
-      "precio_actual": 327.45,
-      "cambio_1d": -4.47
+      "precio_actual": 328.21,
+      "cambio_1d": -4.25
     },
     {
       "ticker": "INTU",
@@ -394,8 +394,8 @@
       "precio": 271.17,
       "take_profit": 303.71,
       "stop_loss": 252.19,
-      "precio_actual": 275.19,
-      "cambio_1d": -0.53
+      "precio_actual": 273.77,
+      "cambio_1d": -1.04
     },
     {
       "ticker": "MCO",
@@ -403,8 +403,8 @@
       "precio": 472.89,
       "take_profit": 529.64,
       "stop_loss": 439.79,
-      "precio_actual": 497.37,
-      "cambio_1d": 1.18
+      "precio_actual": 496.95,
+      "cambio_1d": 1.09
     },
     {
       "ticker": "SPGI",
@@ -412,8 +412,8 @@
       "precio": 414.97,
       "take_profit": 464.77,
       "stop_loss": 389.07,
-      "precio_actual": 475.64,
-      "cambio_1d": 1.38
+      "precio_actual": 475.33,
+      "cambio_1d": 1.32
     },
     {
       "ticker": "NOC",
@@ -421,8 +421,8 @@
       "precio": 540.37,
       "take_profit": 602.56,
       "stop_loss": 500.34,
-      "precio_actual": 575.68,
-      "cambio_1d": -1.9
+      "precio_actual": 575.09,
+      "cambio_1d": -2.0
     },
     {
       "ticker": "AAPL",
@@ -430,8 +430,8 @@
       "precio": 308.63,
       "take_profit": 345.0,
       "stop_loss": 286.0,
-      "precio_actual": 348.37,
-      "cambio_1d": 0.72
+      "precio_actual": 349.46,
+      "cambio_1d": 1.04
     },
     {
       "ticker": "FTNT",
@@ -439,8 +439,8 @@
       "precio": 163.31,
       "take_profit": 181.44,
       "stop_loss": 150.66,
-      "precio_actual": 167.65,
-      "cambio_1d": -5.95
+      "precio_actual": 168.39,
+      "cambio_1d": -5.53
     },
     {
       "ticker": "SLV",
@@ -448,8 +448,8 @@
       "precio": 56.11,
       "take_profit": 62.16,
       "stop_loss": 51.62,
-      "precio_actual": 40.78,
-      "cambio_1d": -2.25
+      "precio_actual": 40.89,
+      "cambio_1d": -1.99
     },
     {
       "ticker": "USO",
@@ -457,8 +457,8 @@
       "precio": 114.83,
       "take_profit": 124.02,
       "stop_loss": 107.79,
-      "precio_actual": 135.73,
-      "cambio_1d": -2.06
+      "precio_actual": 135.47,
+      "cambio_1d": -2.24
     },
     {
       "ticker": "CVX",
@@ -466,8 +466,8 @@
       "precio": 177.87,
       "take_profit": 192.1,
       "stop_loss": 166.58,
-      "precio_actual": 212.12,
-      "cambio_1d": -0.09
+      "precio_actual": 212.02,
+      "cambio_1d": -0.14
     },
     {
       "ticker": "XLE",
@@ -475,8 +475,8 @@
       "precio": 55.6,
       "take_profit": 61.6,
       "stop_loss": 52.25,
-      "precio_actual": 62.56,
-      "cambio_1d": -0.56
+      "precio_actual": 62.49,
+      "cambio_1d": -0.67
     },
     {
       "ticker": "PANW",
@@ -484,8 +484,8 @@
       "precio": 338.31,
       "take_profit": 379.07,
       "stop_loss": 314.63,
-      "precio_actual": 453.4,
-      "cambio_1d": -2.83
+      "precio_actual": 455.14,
+      "cambio_1d": -2.46
     },
     {
       "ticker": "META",
@@ -493,8 +493,8 @@
       "precio": 631.48,
       "take_profit": 707.26,
       "stop_loss": 587.28,
-      "precio_actual": 651.47,
-      "cambio_1d": 4.12
+      "precio_actual": 650.6,
+      "cambio_1d": 3.98
     },
     {
       "ticker": "CSCO",
@@ -502,8 +502,8 @@
       "precio": 118.31,
       "take_profit": 132.51,
       "stop_loss": 110.03,
-      "precio_actual": 110.33,
-      "cambio_1d": 0.79
+      "precio_actual": 110.64,
+      "cambio_1d": 1.08
     },
     {
       "ticker": "NVDA",
@@ -511,8 +511,8 @@
       "precio": 210.1,
       "take_profit": 233.0,
       "stop_loss": 193.44,
-      "precio_actual": 130.24,
-      "cambio_1d": -6.17
+      "precio_actual": 130.87,
+      "cambio_1d": -5.72
     },
     {
       "ticker": "WEAT",
@@ -520,8 +520,8 @@
       "precio": 23.86,
       "take_profit": 25.77,
       "stop_loss": 22.19,
-      "precio_actual": 21.04,
-      "cambio_1d": -0.85
+      "precio_actual": 21.05,
+      "cambio_1d": -0.8
     },
     {
       "ticker": "NXPI",
@@ -529,8 +529,8 @@
       "precio": 278.39,
       "take_profit": 308.0,
       "stop_loss": 255.75,
-      "precio_actual": 260.77,
-      "cambio_1d": -2.92
+      "precio_actual": 258.26,
+      "cambio_1d": -3.85
     },
     {
       "ticker": "XOM",
@@ -538,8 +538,8 @@
       "precio": 144.51,
       "take_profit": 154.98,
       "stop_loss": 133.46,
-      "precio_actual": 162.3,
-      "cambio_1d": 0.0
+      "precio_actual": 162.15,
+      "cambio_1d": -0.09
     },
     {
       "ticker": "JPM",
@@ -547,8 +547,8 @@
       "precio": 347.47,
       "take_profit": 389.17,
       "stop_loss": 330.1,
-      "precio_actual": 314.4,
-      "cambio_1d": -1.09
+      "precio_actual": 314.78,
+      "cambio_1d": -0.97
     },
     {
       "ticker": "BAC",
@@ -556,8 +556,8 @@
       "precio": 61.655,
       "take_profit": 69.06,
       "stop_loss": 58.57,
-      "precio_actual": 46.53,
-      "cambio_1d": -0.58
+      "precio_actual": 46.54,
+      "cambio_1d": -0.56
     },
     {
       "ticker": "BLK",
@@ -565,8 +565,8 @@
       "precio": 1102.795,
       "take_profit": 1.0,
       "stop_loss": 1.0,
-      "precio_actual": 1130.92,
-      "cambio_1d": -1.2
+      "precio_actual": 1134.03,
+      "cambio_1d": -0.93
     },
     {
       "ticker": "ABT",
@@ -574,8 +574,8 @@
       "precio": 99.04,
       "take_profit": 110.32,
       "stop_loss": 92.1,
-      "precio_actual": 106.23,
-      "cambio_1d": 2.33
+      "precio_actual": 106.47,
+      "cambio_1d": 2.56
     },
     {
       "ticker": "PLD",
@@ -583,8 +583,8 @@
       "precio": 148.54,
       "take_profit": 164.64,
       "stop_loss": 138.18,
-      "precio_actual": 127.98,
-      "cambio_1d": -0.3
+      "precio_actual": 127.59,
+      "cambio_1d": -0.61
     },
     {
       "ticker": "ITW",
@@ -592,8 +592,8 @@
       "precio": 281.28,
       "take_profit": 313.6,
       "stop_loss": 261.6,
-      "precio_actual": 281.88,
-      "cambio_1d": -2.2
+      "precio_actual": 282.31,
+      "cambio_1d": -2.05
     },
     {
       "ticker": "BMY",
@@ -601,8 +601,8 @@
       "precio": 61.95,
       "take_profit": 68.88,
       "stop_loss": 57.2,
-      "precio_actual": 64.47,
-      "cambio_1d": -0.63
+      "precio_actual": 64.69,
+      "cambio_1d": -0.29
     },
     {
       "ticker": "GILD",
@@ -610,8 +610,8 @@
       "precio": 138.695,
       "take_profit": 154.56,
       "stop_loss": 128.34,
-      "precio_actual": 172.92,
-      "cambio_1d": -1.14
+      "precio_actual": 173.35,
+      "cambio_1d": -0.9
     },
     {
       "ticker": "ISRG",
@@ -619,8 +619,8 @@
       "precio": 344.535,
       "take_profit": 383.04,
       "stop_loss": 323.9,
-      "precio_actual": 418.74,
-      "cambio_1d": -0.69
+      "precio_actual": 419.33,
+      "cambio_1d": -0.55
     },
     {
       "ticker": "NSC",
@@ -628,8 +628,8 @@
       "precio": 348.55,
       "take_profit": 389.44,
       "stop_loss": 322.71,
-      "precio_actual": 335.05,
-      "cambio_1d": -1.14
+      "precio_actual": 334.78,
+      "cambio_1d": -1.22
     },
     {
       "ticker": "UNP",
@@ -637,8 +637,8 @@
       "precio": 304.33,
       "take_profit": 339.84,
       "stop_loss": 281.79,
-      "precio_actual": 299.5,
-      "cambio_1d": -0.91
+      "precio_actual": 299.25,
+      "cambio_1d": -0.99
     },
     {
       "ticker": "EMR",
@@ -646,8 +646,8 @@
       "precio": 148.51,
       "take_profit": 166.33,
       "stop_loss": 138.11,
-      "precio_actual": 163.1,
-      "cambio_1d": -2.32
+      "precio_actual": 163.09,
+      "cambio_1d": -2.33
     },
     {
       "ticker": "SAN.MC",
@@ -655,8 +655,8 @@
       "precio": 12.328,
       "take_profit": null,
       "stop_loss": null,
-      "precio_actual": 10.64,
-      "cambio_1d": 0.0
+      "precio_actual": NaN,
+      "cambio_1d": NaN
     },
     {
       "ticker": "ETH-USD",
@@ -664,8 +664,8 @@
       "precio": 1964.71,
       "take_profit": null,
       "stop_loss": null,
-      "precio_actual": 1453.19,
-      "cambio_1d": 1.53
+      "precio_actual": 1431.38,
+      "cambio_1d": 0.0
     },
     {
       "ticker": "BTC-USD",
@@ -673,8 +673,8 @@
       "precio": 65290.5,
       "take_profit": null,
       "stop_loss": null,
-      "precio_actual": 47482.69,
-      "cambio_1d": 2.31
+      "precio_actual": 46813.23,
+      "cambio_1d": 0.0
     },
     {
       "ticker": "BNB-USD",
@@ -682,8 +682,8 @@
       "precio": 572.01,
       "take_profit": null,
       "stop_loss": null,
-      "precio_actual": 450.48,
-      "cambio_1d": -1.79
+      "precio_actual": 447.45,
+      "cambio_1d": 0.0
     },
     {
       "ticker": "DOT-USD",
@@ -691,7 +691,7 @@
       "precio": 0.811,
       "take_profit": null,
       "stop_loss": null,
-      "precio_actual": 0.52,
+      "precio_actual": 0.53,
       "cambio_1d": 0.0
     },
     {
@@ -700,8 +700,8 @@
       "precio": NaN,
       "take_profit": 411.4,
       "stop_loss": 341.6,
-      "precio_actual": 433.93,
-      "cambio_1d": 0.69
+      "precio_actual": 433.56,
+      "cambio_1d": 0.6
     },
     {
       "ticker": "REGN",
@@ -709,8 +709,8 @@
       "precio": 707.35,
       "take_profit": 791.23,
       "stop_loss": 657.84,
-      "precio_actual": 1034.69,
-      "cambio_1d": 1.56
+      "precio_actual": 1035.23,
+      "cambio_1d": 1.61
     },
     {
       "ticker": "SNPS",
@@ -718,8 +718,8 @@
       "precio": 388.76,
       "take_profit": 431.2,
       "stop_loss": 362.9,
-      "precio_actual": 399.98,
-      "cambio_1d": -1.59
+      "precio_actual": 399.9,
+      "cambio_1d": -1.61
     },
     {
       "ticker": "BP.L",
@@ -727,8 +727,8 @@
       "precio": 561.0,
       "take_profit": null,
       "stop_loss": null,
-      "precio_actual": 571.3,
-      "cambio_1d": 0.85
+      "precio_actual": NaN,
+      "cambio_1d": NaN
     },
     {
       "ticker": "MSFT",
@@ -736,8 +736,8 @@
       "precio": 499.86,
       "take_profit": 559.84,
       "stop_loss": 474.87,
-      "precio_actual": 454.41,
-      "cambio_1d": 0.98
+      "precio_actual": 458.57,
+      "cambio_1d": 1.9
     },
     {
       "ticker": "ASML.AS",
@@ -745,8 +745,8 @@
       "precio": 1568.2,
       "take_profit": null,
       "stop_loss": null,
-      "precio_actual": 1222.6,
-      "cambio_1d": -1.0
+      "precio_actual": NaN,
+      "cambio_1d": NaN
     },
     {
       "ticker": "EQIX",
@@ -754,8 +754,8 @@
       "precio": 1102.1,
       "take_profit": 1.0,
       "stop_loss": 1.0,
-      "precio_actual": 1007.38,
-      "cambio_1d": -0.7
+      "precio_actual": 1007.85,
+      "cambio_1d": -0.66
     },
     {
       "ticker": "SPY",
@@ -763,8 +763,8 @@
       "precio": NaN,
       "take_profit": 16.24,
       "stop_loss": 13.49,
-      "precio_actual": 720.17,
-      "cambio_1d": -1.09
+      "precio_actual": 721.14,
+      "cambio_1d": -0.95
     },
     {
       "ticker": "GLD",
@@ -772,8 +772,8 @@
       "precio": 411.52,
       "take_profit": 457.6,
       "stop_loss": 379.44,
-      "precio_actual": 345.86,
-      "cambio_1d": -0.3
+      "precio_actual": 346.38,
+      "cambio_1d": -0.15
     },
     {
       "ticker": "XLV",
@@ -781,8 +781,8 @@
       "precio": 176.08,
       "take_profit": 195.44,
       "stop_loss": 162.3,
-      "precio_actual": 184.98,
-      "cambio_1d": -0.22
+      "precio_actual": 185.34,
+      "cambio_1d": -0.02
     },
     {
       "ticker": "VRTX",
@@ -790,8 +790,8 @@
       "precio": 552.06,
       "take_profit": 616.0,
       "stop_loss": 522.5,
-      "precio_actual": 545.46,
-      "cambio_1d": -0.34
+      "precio_actual": 546.05,
+      "cambio_1d": -0.24
     },
     {
       "ticker": "LINK-USD",
@@ -799,8 +799,8 @@
       "precio": 11.427,
       "take_profit": 12.34,
       "stop_loss": 10.63,
-      "precio_actual": 7.48,
-      "cambio_1d": -0.93
+      "precio_actual": 7.41,
+      "cambio_1d": 0.0
     },
     {
       "ticker": "TSLA",
@@ -808,8 +808,8 @@
       "precio": 368.1,
       "take_profit": 395.28,
       "stop_loss": 340.38,
-      "precio_actual": 370.88,
-      "cambio_1d": -9.68
+      "precio_actual": 368.12,
+      "cambio_1d": -10.36
     },
     {
       "ticker": "EW",
@@ -817,8 +817,8 @@
       "precio": 89.28,
       "take_profit": 99.12,
       "stop_loss": 82.31,
-      "precio_actual": 108.24,
-      "cambio_1d": 0.53
+      "precio_actual": 107.88,
+      "cambio_1d": 0.2
     },
     {
       "ticker": "SOL-USD",
@@ -826,8 +826,8 @@
       "precio": 117.76,
       "take_profit": 127.18,
       "stop_loss": 109.52,
-      "precio_actual": 59.49,
-      "cambio_1d": -2.87
+      "precio_actual": 59.26,
+      "cambio_1d": 0.0
     },
     {
       "ticker": "DOGE-USD",
@@ -844,8 +844,8 @@
       "precio": 90.9,
       "take_profit": 100.8,
       "stop_loss": 83.7,
-      "precio_actual": 70.22,
-      "cambio_1d": -2.46
+      "precio_actual": 70.2,
+      "cambio_1d": -2.49
     },
     {
       "ticker": "ENI.MI",
@@ -853,8 +853,8 @@
       "precio": 24.66,
       "take_profit": 27.44,
       "stop_loss": 22.79,
-      "precio_actual": 24.5,
-      "cambio_1d": 0.7
+      "precio_actual": NaN,
+      "cambio_1d": NaN
     },
     {
       "ticker": "AMT",
@@ -862,8 +862,8 @@
       "precio": 178.9254,
       "take_profit": 198.24,
       "stop_loss": 164.61,
-      "precio_actual": 188.45,
-      "cambio_1d": 0.36
+      "precio_actual": 188.84,
+      "cambio_1d": 0.56
     },
     {
       "ticker": "SAP.DE",
@@ -871,8 +871,8 @@
       "precio": 191.64,
       "take_profit": null,
       "stop_loss": null,
-      "precio_actual": 189.22,
-      "cambio_1d": -0.96
+      "precio_actual": NaN,
+      "cambio_1d": NaN
     },
     {
       "ticker": "AMZN",
@@ -880,8 +880,8 @@
       "precio": 263.254,
       "take_profit": 292.32,
       "stop_loss": 242.73,
-      "precio_actual": 254.91,
-      "cambio_1d": 0.15
+      "precio_actual": 255.26,
+      "cambio_1d": 0.29
     },
     {
       "ticker": "PG",
@@ -889,8 +889,8 @@
       "precio": 166.415,
       "take_profit": 178.2,
       "stop_loss": 156.75,
-      "precio_actual": 176.75,
-      "cambio_1d": 0.49
+      "precio_actual": 176.77,
+      "cambio_1d": 0.51
     },
     {
       "ticker": "GOOGL",
@@ -898,8 +898,8 @@
       "precio": 302.43,
       "take_profit": 336.0,
       "stop_loss": 279.0,
-      "precio_actual": 288.44,
-      "cambio_1d": 1.07
+      "precio_actual": 287.75,
+      "cambio_1d": 0.9
     },
     {
       "ticker": "PALL",
@@ -907,8 +907,8 @@
       "precio": 15.7,
       "take_profit": 17.58,
       "stop_loss": 14.6,
-      "precio_actual": 17.3,
-      "cambio_1d": -1.26
+      "precio_actual": 17.32,
+      "cambio_1d": -1.14
     }
   ]
 }
