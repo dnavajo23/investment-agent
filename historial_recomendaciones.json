@@ -5565,5 +5565,32 @@
     "fecha": "2026-12-08",
     "recomendaciones": [],
     "verificado": false
+  },
+  {
+    "fecha": "2026-12-08",
+    "recomendaciones": [
+      {
+        "ticker": "CRWD",
+        "accion": "COMPRAR",
+        "precio": 254.8,
+        "take_profit": 282.24,
+        "stop_loss": 234.36
+      },
+      {
+        "ticker": "NET",
+        "accion": "COMPRAR",
+        "precio": 375.91,
+        "take_profit": 416.64,
+        "stop_loss": 345.96
+      },
+      {
+        "ticker": "DDOG",
+        "accion": "COMPRAR",
+        "precio": 188.11,
+        "take_profit": 208.32,
+        "stop_loss": 172.98
+      }
+    ],
+    "verificado": false
   }
 ]
