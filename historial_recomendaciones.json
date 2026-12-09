@@ -5612,5 +5612,25 @@
       }
     ],
     "verificado": false
+  },
+  {
+    "fecha": "2026-12-09",
+    "recomendaciones": [
+      {
+        "ticker": "SNPS",
+        "accion": "COMPRAR",
+        "precio": 457.33,
+        "take_profit": 509.6,
+        "stop_loss": 423.15
+      },
+      {
+        "ticker": "SLV",
+        "accion": "COMPRAR",
+        "precio": 42.51,
+        "take_profit": 47.61,
+        "stop_loss": 39.53
+      }
+    ],
+    "verificado": false
   }
 ]
