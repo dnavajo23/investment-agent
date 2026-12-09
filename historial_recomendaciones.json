@@ -5483,7 +5483,7 @@
         "stop_loss": 159.49
       }
     ],
-    "verificado": false
+    "verificado": true
   },
   {
     "fecha": "2026-12-03",
@@ -5589,6 +5589,26 @@
         "precio": 188.11,
         "take_profit": 208.32,
         "stop_loss": 172.98
+      }
+    ],
+    "verificado": false
+  },
+  {
+    "fecha": "2026-12-09",
+    "recomendaciones": [
+      {
+        "ticker": "NET",
+        "accion": "COMPRAR",
+        "precio": 376.0,
+        "take_profit": 421.12,
+        "stop_loss": 349.68
+      },
+      {
+        "ticker": "BMY",
+        "accion": "COMPRAR",
+        "precio": 62.08,
+        "take_profit": 74.5,
+        "stop_loss": 57.73
       }
     ],
     "verificado": false
