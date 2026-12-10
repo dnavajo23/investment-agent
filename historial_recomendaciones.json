@@ -5645,5 +5645,18 @@
       }
     ],
     "verificado": false
+  },
+  {
+    "fecha": "2026-12-10",
+    "recomendaciones": [
+      {
+        "ticker": "DE",
+        "accion": "COMPRAR",
+        "precio": 634.52,
+        "take_profit": null,
+        "stop_loss": null
+      }
+    ],
+    "verificado": false
   }
 ]
