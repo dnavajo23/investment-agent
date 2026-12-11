@@ -5663,5 +5663,18 @@
     "fecha": "2026-12-11",
     "recomendaciones": [],
     "verificado": false
+  },
+  {
+    "fecha": "2026-12-11",
+    "recomendaciones": [
+      {
+        "ticker": "NOW",
+        "accion": "COMPRAR",
+        "precio": 75.55,
+        "take_profit": 83.44,
+        "stop_loss": 69.29
+      }
+    ],
+    "verificado": false
   }
 ]
