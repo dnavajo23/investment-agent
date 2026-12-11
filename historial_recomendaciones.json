@@ -5549,12 +5549,12 @@
   {
     "fecha": "2026-12-04",
     "recomendaciones": [],
-    "verificado": false
+    "verificado": true
   },
   {
     "fecha": "2026-12-04",
     "recomendaciones": [],
-    "verificado": false
+    "verificado": true
   },
   {
     "fecha": "2026-12-07",
@@ -5657,6 +5657,11 @@
         "stop_loss": null
       }
     ],
+    "verificado": false
+  },
+  {
+    "fecha": "2026-12-11",
+    "recomendaciones": [],
     "verificado": false
   }
 ]
