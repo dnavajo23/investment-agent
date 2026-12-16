@@ -5753,5 +5753,32 @@
       }
     ],
     "verificado": false
+  },
+  {
+    "fecha": "2026-12-16",
+    "recomendaciones": [
+      {
+        "ticker": "AMD",
+        "accion": "COMPRAR",
+        "precio": 437.02,
+        "take_profit": 472.0,
+        "stop_loss": 406.43
+      },
+      {
+        "ticker": "ORCL",
+        "accion": "COMPRAR",
+        "precio": 108.062,
+        "take_profit": 116.48,
+        "stop_loss": 96.72
+      },
+      {
+        "ticker": "ASML.AS",
+        "accion": "COMPRAR",
+        "precio": 1226.0,
+        "take_profit": 1.0,
+        "stop_loss": 1.0
+      }
+    ],
+    "verificado": false
   }
 ]
