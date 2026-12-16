@@ -5611,7 +5611,7 @@
         "stop_loss": 57.73
       }
     ],
-    "verificado": false
+    "verificado": true
   },
   {
     "fecha": "2026-12-09",
@@ -5631,7 +5631,7 @@
         "stop_loss": 39.53
       }
     ],
-    "verificado": false
+    "verificado": true
   },
   {
     "fecha": "2026-12-10",
@@ -5710,6 +5710,33 @@
         "precio": 11.0,
         "take_profit": 12.1,
         "stop_loss": 10.04
+      }
+    ],
+    "verificado": false
+  },
+  {
+    "fecha": "2026-12-16",
+    "recomendaciones": [
+      {
+        "ticker": "ADA-USD",
+        "accion": "COMPRAR",
+        "precio": 0.121,
+        "take_profit": 0.136,
+        "stop_loss": 0.113
+      },
+      {
+        "ticker": "LINK-USD",
+        "accion": "COMPRAR",
+        "precio": 7.03,
+        "take_profit": 7.87,
+        "stop_loss": 6.54
+      },
+      {
+        "ticker": "DOT-USD",
+        "accion": "COMPRAR",
+        "precio": 0.5482,
+        "take_profit": 0.614,
+        "stop_loss": 0.51
       }
     ],
     "verificado": false
